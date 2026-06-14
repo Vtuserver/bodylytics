@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { AppProvider, useApp } from './context/AppContext';
 import { ToastProvider } from './context/ToastContext';
 import Navbar      from './components/Navbar';
@@ -36,6 +37,7 @@ const App = () => (
   <AppProvider>
     <ToastProvider>
       <AppShell />
+      <Analytics />
     </ToastProvider>
   </AppProvider>
 );
